@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SASMINA B.G.A</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- this is for navigation bar -->
+  <nav>
+    <div class="nav-logo" onclick="showPage('home')">AMIRU       SASMINA</div>
+    <ul class="nav-links">
+      <li><a onclick="showPage('home')" data-page="home" class="active">Home</a></li>
+      <li><a onclick="showPage('blog')" data-page="blog">Blog</a></li>
+      <li><a onclick="showPage('contact')" data-page="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <div id="home" class="page active">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <section class="hero">
+      <div class="hero-tag">Available for opportunities</div>
+      <h1>
+        Creative<br/>
+        <span class="line-accent">Developer</span><br/>
+        &amp; Student.
+      </h1>
+      <p class="hero-sub">I am a undergraduate in university of moratuwa.I am studying information technology and management degree in faculty of information technology.</p>
+      <p class="hero-sub">
+        Building things at the intersection of code and design.
+        Currently studying Computer Science — turning curiosity into projects.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('contact')">Get in touch</button>
+        <button class="btn-ghost" onclick="showPage('blog')">Read my blog →</button>
+      </div>
+    </section>
+
+    
+    <section class="skills-section">
+      <div class="section-label">// What I do</div>
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">Frontend Dev</div>
+          <div class="skill-desc">HTML, CSS, JavaScript — building interactive experiences from scratch.</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-desc">Data analysis, automation scripts, and backend logic.</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">Databases</div>
+          <div class="skill-desc">SQL fundamentals, schema design, and basic queries.</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <div class="skill-name">Git &amp; CLI</div>
+          <div class="skill-desc">Version control, terminal workflows, and collaborative coding.</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📐</div>
+          <div class="skill-name">UI Design</div>
+          <div class="skill-desc">Figma prototyping, design systems, and clean visual layouts.</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🧠</div>
+          <div class="skill-name">Problem Solving</div>
+          <div class="skill-desc">Algorithms, data structures, and breaking down complex challenges.</div>
+        </div>
+          <div class="skill-card">
+          
+          <div class="skill-name">Professional Trader</div>
+          <div class="skill-desc">Crypto,Stock Market.</div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="projects-section">
+      <div class="section-label">// Selected work</div>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-label">-- Coming Soon--</div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-num">01 — 2024</div>
+          <div class="project-title">Study Planner App</div>
+          <p class="project-desc">A productivity tool that helps students organise tasks, track deadlines, and visualise study streaks.</p>
+          <div class="project-tags">
+            <span class="tag cyan">JavaScript</span>
+            <span class="tag purple">CSS</span>
+            <span class="tag">LocalStorage</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-num">02 — 2024</div>
+          <div class="project-title">Weather Dashboard</div>
+          <p class="project-desc">Real-time weather visualisation using OpenWeather API with animated data charts and 7-day forecasts.</p>
+          <div class="project-tags">
+            <span class="tag cyan">React</span>
+            <span class="tag green">API</span>
+            <span class="tag purple">Recharts</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-num">03 — 2025</div>
+          <div class="project-title">Python Data Analyser</div>
+          <p class="project-desc">CLI tool to load CSV datasets, compute statistics, and generate clean summary reports automatically.</p>
+          <div class="project-tags">
+            <span class="tag green">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag cyan">Matplotlib</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2025 YourName_ — All rights reserved.</div>
+      <div>Built with <span>♥</span> &amp; lots of caffeine.</div>
+    </footer>
+  </div>
+
+    <!-- this is for the blog page-->
+
+  <div id="blog" class="page">
+    <div class="page-hero">
+      <div class="page-hero-label">// Thoughts &amp; writings</div>
+      <h2>The Blog</h2>
+      <p>Essays on learning, building, and navigating student life in tech. Updated irregularly but thoughtfully.</p>
+    </div>
+
+    <div class="blog-list">
+      <div class="blog-card">
+        <div>
+          <div class="blog-date">May 06, 2026 </div>
+          <div class="blog-title">Can you identify CSS?</div>
+          
+          <div class="project-tags">
+            
+            <span class="tag"><a href="https://medium.com/@sasmina.official/can-you-identify-css-707d34a0c126">Story</a></span>
+          </div>
+        </div>
+        <div class="blog-arrow">→</div>
+      </div>
+
+      <div class="blog-card">
+        <div>
+          <div class="blog-date"> <div class="page-hero-label">--Coming Soon--</div></div>
+          <div class="blog-title">Can you Identify HTML?</div>
+          <p class="blog-excerpt">HTML is like a basement of the building.</p>
+          <div class="project-tags">
+            <span class="tag purple">Productivity</span>
+            <span class="tag">Learning</span>
+          </div>
+        </div>
+        <div class="blog-arrow">→</div>
+      </div>
+
+      <div class="blog-card">
+        <div>
+          <div class="blog-date">      <div class="page-hero-label">--Coming Soon--</div>
+</div>
+          <div class="blog-title">Understanding Async JavaScript — A Visual Explainer</div>
+          <p class="blog-excerpt">Promises, async/await, and the event loop finally explained in a way that made my brain click. With diagrams.</p>
+          <div class="project-tags">
+            <span class="tag cyan">JavaScript</span>
+            <span class="tag green">Tutorial</span>
+          </div>
+        </div>
+        <div class="blog-arrow">→</div>
+      </div>
+
+      <div class="blog-card">
+        <div>
+          <div class="blog-date"> <div class="page-hero-label">--Coming Soon--</div></div>
+          <div class="blog-title">Do you Know about Mp3 and Mp4?</div>
+          <p class="blog-excerpt">Mp3 is about the sound.Mp4 is a combination of visual and sound.</p>
+          <div class="project-tags">
+          
+            
+          </div>
+        </div>
+        <div class="blog-arrow">→</div>
+      </div>
+
+      <div class="blog-card">
+        <div>
+          <div class="blog-date"><div class="page-hero-label">--Coming Soon--</div></div>
+          <div class="blog-title">Setting Up a Dev Environment That Won't Make You Cry</div>
+          <p class="blog-excerpt">Terminal, VS Code, Git — the exact setup I use every day and the plugins that changed everything.</p>
+          <div class="project-tags">
+            <span class="tag green">Setup</span>
+            <span class="tag">Tools</span>
+          </div>
+        </div>
+        <div class="blog-arrow">→</div>
+      </div>
+    </div>
+
+    <footer>
+      <div>© 2025 YourName_ — All rights reserved.</div>
+      <div>Built with <span>♥</span> &amp; lots of caffeine.</div>
+    </footer>
+  </div>
+
+      <!-- this is for the contact page-->
+
+  <div id="contact" class="page">
+    <div class="contact-layout">
+      <div class="contact-info">
+        <div class="section-label">// Say hello</div>
+        <h2>Let's<br/>Connect.</h2>
+        <p>Whether you have a project idea, a question, or just want to chat about tech — my inbox is always open.</p>
+
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:hello@yourname.dev">
+            <span class="contact-link-icon">✉️</span>
+            hello@yourname.dev
+          </a>
+          <a class="contact-link" href="https://github.com" target="_blank">
+            <span class="contact-link-icon">🐙</span>
+            github.com/yourname
+          </a>
+          <a class="contact-link" href="https://linkedin.com" target="_blank">
+            <span class="contact-link-icon">💼</span>
+            linkedin.com/in/yourname
+          </a>
+          <a class="contact-link" href="https://twitter.com" target="_blank">
+            <span class="contact-link-icon">🐦</span>
+            @yourname
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <div class="form-title">Send a message</div>
+
+        <div id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" id="fname" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="you@email.com" id="femail" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="What's this about?" id="fsubject" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me what's on your mind…" id="fmessage"></textarea>
+          </div>
+          <button class="btn-submit" onclick="handleSubmit()">Send Message →</button>
+        </div>
+
+        <div class="form-success" id="form-success">
+          <div class="success-icon">✓</div>
+          <strong>Message sent!</strong><br/>
+          Thanks for reaching out. I'll get back to you within 24–48 hours.
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
